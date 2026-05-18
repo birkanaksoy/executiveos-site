@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Executive OS</title>
+<style>
+  :root { --bg: #0A0A0D; --gold: #C8A24A; --text: #F5F5F7; --muted: #9A9A9A; }
+  body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; line-height: 1.65; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 60px 28px; }
+  h1 { font-family: "EB Garamond", Georgia, serif; font-size: 38px; font-weight: 400; color: var(--gold); margin-bottom: 8px; }
+  .meta { color: var(--muted); font-size: 13px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 40px; }
+  h2 { font-family: "EB Garamond", Georgia, serif; font-size: 22px; color: var(--gold); margin: 36px 0 12px; font-weight: 500; }
+  p { margin-bottom: 14px; font-size: 15px; }
+  a { color: var(--gold); text-decoration: none; }
+  nav { margin-top: 60px; padding-top: 24px; border-top: 0.5px solid rgba(255,255,255,0.08); font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+  nav a { margin-right: 24px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Privacy Policy</h1>
+  <div class="meta">Last updated: 2026-05-18</div>
+
+  <h2>Summary</h2>
+  <p>Executive OS is engineered to keep your data on your device. We never collect, transmit, log, or sell your data. There is no analytics, no telemetry, no advertising, and no remote backend operated by us.</p>
+
+  <h2>Data storage</h2>
+  <p>All assets, tasks, vault entries, decisions, time blocks, and audit logs are stored in encrypted blobs (AES-GCM 256-bit) inside the application's sandbox. The master key is held in the iOS Keychain, protected by a biometric- and passcode-bound access control (kSecAttrAccessibleWhenUnlockedThisDeviceOnly + .userPresence). The encryption key never leaves the Secure Enclave.</p>
+
+  <h2>Backups</h2>
+  <p>Encrypted files are excluded from iCloud and iTunes backups by default. To create a portable backup, use the in-app encrypted export feature. The exported file is itself AES-GCM encrypted with your device key and is unreadable on any other device.</p>
+
+  <h2>Anthropic API (optional)</h2>
+  <p>If you provide an Anthropic API key in Settings, the app may send anonymized contextual summaries (scores, headlines) to Anthropic's servers to generate enhanced briefings or decision analyses. No personally identifying information is sent. Your API key is encrypted at rest with the same master key. If you do not provide a key, the app runs entirely offline.</p>
+
+  <h2>Permissions</h2>
+  <p>Face ID / Touch ID / passcode are used solely to unlock local data. Notifications are used only for local reminders generated on-device. Microphone, camera, and calendar access (when applicable) are scoped to the explicit feature requested and never persisted beyond the resulting encrypted entry.</p>
+
+  <h2>Audit log</h2>
+  <p>An audit log records security-relevant events (unlock, screenshot blocked, settings change, etc.) for your own forensic review. The log is encrypted and stored on-device only.</p>
+
+  <h2>Wipe</h2>
+  <p>You may erase the master key and all encrypted data at any time from Settings → Wipe All Data. This action is irreversible.</p>
+
+  <h2>Children</h2>
+  <p>Executive OS is not directed at children under 13 and does not knowingly collect data from anyone.</p>
+
+  <h2>Changes</h2>
+  <p>If we update this policy, we will revise the "Last updated" date above. Material changes will be surfaced in the app.</p>
+
+  <h2>Contact</h2>
+  <p>Reachable via the App Store listing or <a href="mailto:the support page below">the support page below</a>.</p>
+
+  <nav><a href="index.html">Home</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
+</div>
+</body>
+</html>
